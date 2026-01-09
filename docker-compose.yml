@@ -11,6 +11,8 @@ services:
       - "5500:5500"
     volumes:
       - oracle-data:/opt/oracle/oradata
+      #- oracle-data-exo1:/opt/oracle/oradata-exo1
 
 volumes:
   oracle-data:
+  #oracle-data-exo1:
