@@ -12,8 +12,8 @@ services:
     volumes:
       - oracle-data:/opt/oracle/oradata
       #- oracle-data-exo1:/opt/oracle/oradata-exo1
-      #- oracle-data-exo1:/opt/oracle/oradata-TPCH3
-      #- oracle-data-exo1:/opt/oracle/oradata-TPCH4
+      #- oracle-data-TPCH3:/opt/oracle/oradata-TPCH3
+      #- oracle-data-TPCH4:/opt/oracle/oradata-TPCH4
 
 volumes:
   oracle-data:
